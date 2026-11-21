@@ -1,5 +1,5 @@
 {
- "UPDATED": "2026-11-12",
+ "UPDATED": "2026-11-21",
  "S": {
   "forum": {
    "n": "Revista Fórum (via CNN)",
@@ -312,6 +312,22 @@
   "dpe_1511": {
    "n": "Diario de Pernambuco",
    "u": "https://www.diariodepernambuco.com.br/politica/2026/11/11729200-alcolumbre-marinho-e-tereza-jogam-seus-trunfos.html"
+  },
+  "olhard_2111": {
+   "n": "Olhar Direto",
+   "u": "https://olhardireto.com.br/noticias/mauro-mendes-nao-garante-voto-em-alcolumbre-e-deixa-escolha-para-2027-vou-fazer-o-que-e-certo"
+  },
+  "gazpovo_1911": {
+   "n": "Gazeta do Povo (com entrevista à Folha de S.Paulo)",
+   "u": "https://www.gazetadopovo.com.br/republica/tereza-cristina-admite-deixar-disputa-pelo-senado-para-apoiar-rogerio-marinho/"
+  },
+  "tvsim_1811": {
+   "n": "TV Sim Brasil",
+   "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/18/tereza-cristina-articula-uniao-marinho-contra-alcolumbre"
+  },
+  "tvsim_2111": {
+   "n": "TV Sim Brasil",
+   "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/21/alcolumbre-marinho-90-votos-senado-81-cadeiras"
   }
  },
  "PARTIES": [
@@ -359,6 +375,12 @@
   }
  ],
  "FEED": [
+  {
+   "d": "21/11",
+   "pos": "ind",
+   "t": "Mauro Mendes (União-MT) diz ao Olhar Direto que vai avaliar a disputa no próximo ano e não garante voto em Alcolumbre.",
+   "s": "olhard_2111"
+  },
   {
    "d": "11/11",
    "pos": "mar",
@@ -999,6 +1021,13 @@
    "cand": false,
    "ev": [
     {
+     "d": "18/11/2026",
+     "t": "A TV Sim Brasil afirma que ela condicionou o apoio a uma conversa prévia com Marinho; o texto não traz fala dela.",
+     "s": "tvsim_1811",
+     "added": "2026-11-21",
+     "nv": "relatada"
+    },
+    {
      "d": "15/11/2026",
      "t": "O Diario de Pernambuco afirma que ela demonstra simpatia pela candidatura de Tereza Cristina, com apoio dependente da orientação de Jair Bolsonaro; o texto não traz fala dela.",
      "s": "dpe_1511",
@@ -1265,9 +1294,16 @@
    "pt": "União",
    "sit": "Eleito em 2026",
    "flag": null,
-   "pos": "non",
+   "pos": "ind",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "21/11/2026",
+     "t": "Em entrevista ao programa Resumo do Dia, não garante voto em Alcolumbre e diz que vai avaliar a disputa no próximo ano.",
+     "s": "olhard_2111",
+     "added": "2026-11-21"
+    }
+   ],
    "contato": {
     "status": "pendente",
     "obs": "Eleito(a) ou suplente sem página no Senado; aguardando fonte oficial (TSE ou posse em 01/02/2027)."
@@ -1316,6 +1352,12 @@
    "pos": "ter",
    "cand": true,
    "ev": [
+    {
+     "d": "19/11/2026",
+     "t": "Em entrevista à Folha de S.Paulo, mantém a candidatura e admite retirá-la mais adiante se os votos de Marinho não se somarem aos dela; diz que vai cumprir o que combinou com ele.",
+     "s": "gazpovo_1911",
+     "added": "2026-11-21"
+    },
     {
      "d": "05/11/2026",
      "t": "Disse que pretende conversar com Jair Bolsonaro sobre a disputa e que não vai enfrentar Rogério Marinho; nenhum dos dois definiu quem pode abrir mão.",
@@ -2321,6 +2363,13 @@
    "cand": false,
    "ev": [
     {
+     "d": "21/11/2026",
+     "t": "A TV Sim Brasil afirma que Marinho não conta com o voto dele; o texto não traz fala dele.",
+     "s": "tvsim_2111",
+     "added": "2026-11-21",
+     "nv": "relatada"
+    },
+    {
      "d": "14/11/2026",
      "t": "O Metrópoles afirma que o grupo de Marinho dá como certa a deserção dele, visto como próximo de Alcolumbre; o texto não traz fala dele.",
      "s": "metro_1411",
@@ -2426,8 +2475,8 @@
  },
  "META": {
   "schema": 1,
-  "lastScan": "2026-11-17T00:20:00-03:00",
-  "lastChange": "2026-11-12T21:56:28-03:00",
+  "lastScan": "2026-11-21T17:36:31-03:00",
+  "lastChange": "2026-11-21T17:36:31-03:00",
   "claims": [
    {
     "quem": "Alcolumbre",
@@ -2458,6 +2507,10 @@
    }
   ],
   "changelog": [
+   {
+    "ts": "2026-11-21T17:36:31-03:00",
+    "txt": "Mauro Mendes (União-MT) → indefinido (entrevista ao Olhar Direto, 21/11: decide no ano que vem). Tereza Cristina mantém candidatura e admite retirá-la mais adiante (Folha de S.Paulo, via Gazeta do Povo, 19/11). Relatadas sem fala direta: Michelle Bolsonaro e Eduardo Gomes (TV Sim Brasil). Varredura manual cobrindo 17 a 21/11; prévia e página de cópia antigas não existem mais, nova página de cópia criada."
+   },
    {
     "ts": "2026-11-17T00:20:00-03:00",
     "txt": "Sem mudança no placar. Nova fala de Reinaldo Azambuja (Campo Grande News, 16/11): Marinho segue como candidato do grupo, mas defende nome comum entre Tereza e Marinho; posição mantida. Relatadas sem fala direta: Damares Alves e Michelle Bolsonaro (Diario de Pernambuco, 15/11). Prévia e página de cópia não puderam ser lidas nem publicadas (artifact não encontrado); base usada: data.json do site no ar."
@@ -2659,8 +2712,8 @@
    }
   ],
   "motor": {
-   "lastRun": "2026-11-17T00:20:00-03:00",
-   "githubStatus": "aguardando colagem manual: +1 ev Reinaldo Azambuja (fala direta, posição mantida); +2 relatadas (Damares Alves, Michelle Bolsonaro); sem mudança de posição",
+   "lastRun": "2026-11-21T17:36:31-03:00",
+   "githubStatus": "aguardando colagem manual: Mauro Mendes → indefinido; +1 declaração Tereza Cristina; +2 relatadas (Michelle Bolsonaro, Eduardo Gomes)",
    "githubLastPush": null
   }
  }
