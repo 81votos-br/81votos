@@ -1,5 +1,5 @@
 {
- "UPDATED": "2026-11-21",
+ "UPDATED": "2026-11-26",
  "S": {
   "forum": {
    "n": "Revista Fórum (via CNN)",
@@ -328,6 +328,82 @@
   "tvsim_2111": {
    "n": "TV Sim Brasil",
    "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/21/alcolumbre-marinho-90-votos-senado-81-cadeiras"
+  },
+  "ndmais_2111": {
+   "n": "ND+",
+   "u": "https://ndmais.com.br/politica/tereza-cristina-presidencia-senado-alcolumbre/"
+  },
+  "jp_3010": {
+   "n": "Jovem Pan (coluna Beatriz Manfredini)",
+   "u": "https://jovempan.com.br/colunistas/beatriz-manfredini/pp-racha-sobre-presidencia-do-senado-e-ala-prepara-ato-junto-ao-pl-e-novo-por-marinho/"
+  },
+  "dplan_0411": {
+   "n": "Portal Direto do Planalto",
+   "u": "https://www.diretodoplanalto.com.br/2026/11/senadores-se-reunem-em-apoio-rogerio.html"
+  },
+  "cest_1311": {
+   "n": "Correio do Estado",
+   "u": "https://correiodoestado.com.br/politica/2026/11/13/com-marinho-favorito-michelle-mantem-apoio-a-candidatura-de-tereza-no-senado.html"
+  },
+  "imirante_0911": {
+   "n": "Imirante",
+   "u": "https://m.imirante.com/noticias/brasil/2026/11/09/ipolitica-michelle-bolsonaro-mantem-misterio-rogerio-marinho"
+  },
+  "tribint_2311": {
+   "n": "Tribuna da Internet (reproduz texto de O Globo)",
+   "u": "https://tribunadainternet.com.br/2026/11/23/michelle-bolsonaro-se-afasta-de-rogerio-marinho-e-pode-apoiar-tereza-cristina-no-senado/"
+  },
+  "band_mich": {
+   "n": "Band",
+   "u": "https://www.band.com.br/nacional/brasil/michelle-bolsonaro-e-senador-do-pl-nao-devem-apoiar-marinho"
+  },
+  "tvsim_2411": {
+   "n": "TV Sim Brasil",
+   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/24/marinho-lidera-disputa-presidencia-senado-sem-maioria"
+  },
+  "folhape_0311": {
+   "n": "Folha de Pernambuco",
+   "u": "https://www.folhape.com.br/politica/pl-avanca-por-marinho-a-frente-do-senado/522012/"
+  },
+  "antag_2511": {
+   "n": "O Antagonista",
+   "u": "https://oantagonista.com.br/brasil/bia-kicis-nega-discussao-eleitoral-em-encontro-de-alcolumbre-com-mulheres-do-senado-1/"
+  },
+  "dcm_1811": {
+   "n": "Diário do Centro do Mundo (com base em O Globo)",
+   "u": "https://www.diariodocentrodomundo.com.br/?p=1774059"
+  },
+  "cmanha_2311": {
+   "n": "Correio da Manhã",
+   "u": "https://www.correiodamanha.com.br/nacional/sao-paulo/estado-de-sao-paulo/2026/11/336809-senadores-de-sp-fecham-apoio-a-rogerio-marinho-para-a-presidencia.html"
+  },
+  "gericeira_1111": {
+   "n": "Blog do Gláucio Ericeira (reproduz entrevista à Revista Oeste)",
+   "u": "https://www.glaucioericeira.com.br/2026/11/lahesio-declara-voto-em-rogerio-marinho-para-presidencia-do-senado/"
+  },
+  "rondag_2411": {
+   "n": "Rondoniagora",
+   "u": "https://www.rondoniagora.com/politica/bagattoli-defende-voto-aberto-em-rogerio-marinho-para-presidencia-do-senado"
+  },
+  "nsc_2711": {
+   "n": "NSC Total",
+   "u": "https://www.nsctotal.com.br/politica/presidencia-do-senado-marinho-e-tereza-cristina-ensaiam-previa-na-direita-enquanto-alcolumbre-mira-dissidentes-do-pl"
+  },
+  "muita_1611": {
+   "n": "Muita Informação com Osvaldo Lyra (entrevista à Rádio Metropole)",
+   "u": "https://muitainformacao.com.br/politica/otto-alencar-defende-reeleicao-de-alcolumbre-para-conter-avanco-bolsonarista-no-congresso/"
+  },
+  "muita_0911": {
+   "n": "Muita Informação (com informações do Estadão Conteúdo e G1)",
+   "u": "https://muitainformacao.com.br/politica/divisao-da-direita-e-apoio-de-lula-podem-favorecer-reeleicao-de-alcolumbre-no-senado/"
+  },
+  "rpampa_3011": {
+   "n": "Rádio Pampa (coluna Cláudio Humberto)",
+   "u": "https://www.radiopampa.com.br/alcolumbre-conta-com-seis-votos-da-oposicao/"
+  },
+  "fpatroc_2911": {
+   "n": "Folha de Patrocínio",
+   "u": "https://folhadepatrocinio.com/noticias/derrite-acusa-alcolumbre/"
   }
  },
  "PARTIES": [
@@ -375,6 +451,12 @@
   }
  ],
  "FEED": [
+  {
+   "d": "11/11",
+   "pos": "mar",
+   "t": "Lahesio Bonfim (Novo-MA) defende em entrevista à Revista Oeste eleger Rogério Marinho.",
+   "s": "gericeira_1111"
+  },
   {
    "d": "21/11",
    "pos": "ind",
@@ -635,7 +717,22 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "03/11/2026",
+     "t": "A Folha de Pernambuco afirma que ele vem sendo procurado individualmente por Alcolumbre e ainda não anunciou apoio. O texto não traz fala dele.",
+     "s": "folhape_0311",
+     "nv": "relatada",
+     "added": "2026-11-24"
+    },
+    {
+     "d": "30/10/2026",
+     "t": "A coluna de Beatriz Manfredini (Jovem Pan) afirma que ele é contrário à iniciativa da ala do PP pró-Marinho; o texto não traz fala dele nem diz em quem vota.",
+     "s": "jp_3010",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "dep.arthurlira@camara.leg.br",
     "u": "https://www.camara.leg.br/deputados/160541",
@@ -846,6 +943,12 @@
    "cand": false,
    "ev": [
     {
+     "d": "16/11/2026",
+     "t": "Em entrevista à Rádio Metropole, reafirmou apoio à reeleição de Alcolumbre: \"nós só temos uma saída: apoiar o Davi Alcolumbre.\"",
+     "s": "muita_1611",
+     "added": "2026-11-28"
+    },
+    {
      "d": "out/2026",
      "t": "Declarou em plenário que está disposto a votar novamente em Alcolumbre.",
      "s": "b247U",
@@ -868,7 +971,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "09/11/2026",
+     "t": "O Muita Informação afirma que ele, recém-eleito, apoia a reeleição de Alcolumbre; o texto não traz fala dele.",
+     "s": "muita_0911",
+     "added": "2026-11-29",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "status": "pendente",
     "obs": "Eleito(a) ou suplente sem página no Senado; aguardando fonte oficial (TSE ou posse em 01/02/2027)."
@@ -882,7 +993,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "09/11/2026",
+     "t": "O Muita Informação afirma que ele apoia a reeleição de Alcolumbre; o texto não traz fala dele.",
+     "s": "muita_0911",
+     "added": "2026-11-29",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "sen.jaqueswagner@senado.leg.br",
     "u": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/581",
@@ -955,6 +1074,26 @@
    "cand": false,
    "ev": [
     {
+     "d": "09/11/2026",
+     "t": "O Muita Informação afirma que Tereza Cristina recebeu apoio dela; o texto não traz fala dela.",
+     "s": "muita_0911",
+     "added": "2026-11-29",
+     "nv": "relatada"
+    },
+    {
+     "d": "início de nov.",
+     "t": "Rejeitou a reeleição de Alcolumbre: \"Pode ser qualquer um menos Alcolumbre.\"",
+     "s": "b247D",
+     "added": "2026-11-03"
+    },
+    {
+     "d": "21/11/2026",
+     "t": "O ND+ relata que Tereza Cristina afirma ter o voto dela garantido; o texto não traz fala dela.",
+     "s": "ndmais_2111",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    },
+    {
      "d": "15/11/2026",
      "t": "O Diario de Pernambuco afirma que ela apoia Tereza Cristina e conversa com ela para ampliar apoios; o texto não traz fala dela.",
      "s": "dpe_1511",
@@ -995,12 +1134,6 @@
      "s": "dcm_0811",
      "added": "2026-11-08",
      "nv": "relatada"
-    },
-    {
-     "d": "início de nov.",
-     "t": "Rejeitou a reeleição de Alcolumbre: \"Pode ser qualquer um menos Alcolumbre.\"",
-     "s": "b247D",
-     "added": "2026-11-03"
     }
    ],
    "contato": {
@@ -1020,6 +1153,41 @@
    "pos": "non",
    "cand": false,
    "ev": [
+    {
+     "d": "30/11/2026",
+     "t": "A Rádio Pampa (coluna Cláudio Humberto) afirma que Alcolumbre acredita que ela se absteria caso Marinho seja o adversário; o texto não traz fala dela.",
+     "s": "rpampa_3011",
+     "added": "2026-12-01",
+     "nv": "relatada"
+    },
+    {
+     "d": "09/11/2026",
+     "t": "O Muita Informação afirma que Tereza Cristina recebeu apoio dela; o texto não traz fala dela.",
+     "s": "muita_0911",
+     "added": "2026-11-29",
+     "nv": "relatada"
+    },
+    {
+     "d": "18/11/2026",
+     "t": "O Diário do Centro do Mundo, com base em O Globo, afirma, citando aliados, que ela ainda não decidiu entre Marinho e Tereza Cristina e quer ouvir os dois; o texto não traz fala dela.",
+     "s": "dcm_1811",
+     "added": "2026-11-25",
+     "nv": "relatada"
+    },
+    {
+     "d": "23/11/2026",
+     "t": "A Tribuna da Internet, reproduzindo reportagem de O Globo, afirma que aliados de Alcolumbre e de Marinho esperam que ela apoie Tereza Cristina; ela não se manifestou e o gabinete não respondeu. O texto não traz fala dela.",
+     "s": "tribint_2311",
+     "nv": "relatada",
+     "added": "2026-11-24"
+    },
+    {
+     "d": "21/11/2026",
+     "t": "O ND+ relata que, segundo Tereza Cristina, ela se disse feliz com uma candidata mulher, sem se comprometer; o texto não traz fala dela.",
+     "s": "ndmais_2111",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    },
     {
      "d": "18/11/2026",
      "t": "A TV Sim Brasil afirma que ela condicionou o apoio a uma conversa prévia com Marinho; o texto não traz fala dela.",
@@ -1049,6 +1217,13 @@
      "nv": "relatada"
     },
     {
+     "d": "13/11/2026",
+     "t": "O Correio do Estado, com base na Veja, afirma que ela mantém simpatia pela candidatura de Tereza Cristina; o texto não traz fala dela.",
+     "s": "cest_1311",
+     "added": "2026-11-23",
+     "nv": "relatada"
+    },
+    {
      "d": "12/11/2026",
      "t": "A CartaCapital afirma que ela defende a escolha de uma mulher para comandar o Senado; o texto não traz fala dela nem declaração de voto.",
      "s": "carta_1211",
@@ -1068,6 +1243,13 @@
      "s": "tsertao_0911",
      "added": "2026-11-09",
      "nv": "relatada"
+    },
+    {
+     "d": "09/11/2026",
+     "t": "O Imirante relata que ela foi procurada e não se manifestou; Damares Alves disse que ela vai esperar o próximo ano para se posicionar. Não há fala dela.",
+     "s": "imirante_0911",
+     "added": "2026-11-23",
+     "nv": "relatada"
     }
    ],
    "contato": {
@@ -1084,6 +1266,19 @@
    "pos": "non",
    "cand": false,
    "ev": [
+    {
+     "d": "25/11/2026",
+     "t": "Em fala ao O Antagonista, diz que a direita precisa estar unida para vencer Alcolumbre e que Marinho e Tereza Cristina devem avaliar qual dos dois reúne mais votos; não diz em qual deles vota.",
+     "s": "antag_2511",
+     "added": "2026-11-25"
+    },
+    {
+     "d": "21/11/2026",
+     "t": "O ND+ afirma que ela foi ao lançamento da candidatura de Marinho e defende a direita unida em torno dele; o texto não traz fala dela nem declaração de voto.",
+     "s": "ndmais_2111",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    },
     {
      "d": "12/11/2026",
      "t": "A Gazeta do Povo afirma que ela declarou apoio à candidatura de Rogério Marinho; o texto não traz fala dela nem indica meio ou data.",
@@ -1246,7 +1441,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "30/10/2026",
+     "t": "A coluna de Beatriz Manfredini (Jovem Pan) afirma que ele é contrário à iniciativa da ala do PP pró-Marinho; o texto não traz fala dele nem diz em quem vota.",
+     "s": "jp_3010",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "dep.andrefufuca@camara.leg.br",
     "u": "https://www.camara.leg.br/deputados/178882",
@@ -1263,9 +1466,16 @@
    "pt": "Novo",
    "sit": "Eleito em 2026",
    "flag": null,
-   "pos": "non",
+   "pos": "mar",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "11/11/2026",
+     "t": "Em entrevista à Revista Oeste, reproduzida pelo Blog do Gláucio Ericeira, defendeu eleger Rogério Marinho para a presidência do Senado e disse que Alcolumbre não tem condição de receber seu voto.",
+     "s": "gericeira_1111",
+     "added": "2026-11-26"
+    }
+   ],
    "contato": {
     "status": "pendente",
     "obs": "Eleito(a) ou suplente sem página no Senado; aguardando fonte oficial (TSE ou posse em 01/02/2027)."
@@ -1279,7 +1489,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "30/11/2026",
+     "t": "A Rádio Pampa (coluna Cláudio Humberto) afirma que aliados de Alcolumbre contavam com o voto dele, mas que ele responde que votará em Rogério Marinho; o texto não traz fala dele.",
+     "s": "rpampa_3011",
+     "added": "2026-12-01",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "sen.wellingtonfagundes@senado.leg.br",
     "u": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/1173",
@@ -1396,6 +1614,13 @@
    "cand": false,
    "ev": [
     {
+     "d": "30/11/2026",
+     "t": "A Rádio Pampa (coluna Cláudio Humberto) afirma que ele responde que votará em Rogério Marinho e registra a frase \"Estaremos unidos em torno de uma única candidatura\"; o texto não traz fala dele com o nome do candidato.",
+     "s": "rpampa_3011",
+     "added": "2026-12-01",
+     "nv": "relatada"
+    },
+    {
      "d": "16/11/2026",
      "t": "Em entrevista, chama Marinho de candidato do grupo e defende um nome comum da direita, Tereza Cristina ou Rogério Marinho, conforme quem tiver mais votos.",
      "s": "cgnews_1611",
@@ -1478,6 +1703,12 @@
    "pos": "mar",
    "cand": false,
    "ev": [
+    {
+     "d": "24/11/2026",
+     "t": "Em fala publicada pela TV Sim Brasil, reafirmou que seu voto é em Rogério Marinho e disse considerar a vitória dele \"muito segura\".",
+     "s": "tvsim_2411",
+     "added": "2026-11-24"
+    },
     {
      "d": "05/11/2026",
      "t": "Em publicação no seu site oficial, declara apoio à candidatura de Rogério Marinho e diz que ele compartilha os princípios do PL.",
@@ -2009,7 +2240,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "24/11/2026",
+     "t": "O Rondoniagora afirma que ele tornou público o voto em Rogério Marinho e defendeu votação aberta em entrevista à Rádio Parecis; as aspas publicadas não citam o candidato.",
+     "s": "rondag_2411",
+     "added": "2026-11-26",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "sen.jaimebagattoli@senado.leg.br",
     "u": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6340",
@@ -2067,6 +2306,13 @@
      "t": "Disse ainda não ter definido quem vai apoiar.",
      "s": "folhabv",
      "added": "2026-11-03"
+    },
+    {
+     "d": "30/10/2026",
+     "t": "A coluna de Beatriz Manfredini (Jovem Pan) afirma que ele integra a ala do PP que apoia Marinho; o texto não traz fala dele.",
+     "s": "jp_3010",
+     "added": "2026-11-22",
+     "nv": "relatada"
     }
    ],
    "contato": {
@@ -2151,7 +2397,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "21/11/2026",
+     "t": "O ND+ afirma que ela foi ao lançamento da candidatura de Marinho e defende a direita unida em torno dele; o texto não traz fala dela nem declaração de voto.",
+     "s": "ndmais_2111",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "dep.carolinedetoni@camara.leg.br",
     "u": "https://www.camara.leg.br/deputados/204369",
@@ -2195,6 +2449,12 @@
    "cand": false,
    "ev": [
     {
+     "d": "23/11/2026",
+     "t": "O Correio da Manhã reproduz publicação dele nas redes em que reafirma apoio a Rogério Marinho para a Presidência do Senado.",
+     "s": "cmanha_2311",
+     "added": "2026-11-25"
+    },
+    {
      "d": "05/11/2026",
      "t": "Em entrevista à TMC, declarou apoio à candidatura de Rogério Marinho à Presidência do Senado.",
      "s": "tmc_0511",
@@ -2218,6 +2478,12 @@
    "pos": "mar",
    "cand": false,
    "ev": [
+    {
+     "d": "29/11/2026",
+     "t": "Em painel com investidores em São Paulo, acusa Alcolumbre de lhe oferecer gabinete e apartamento em troca do voto na eleição da Presidência do Senado; não citou candidato.",
+     "s": "fpatroc_2911",
+     "added": "2026-12-01"
+    },
     {
      "d": "07/11/2026",
      "t": "No mesmo vídeo com Van Hattem e Sanderson, declarou apoio a Rogério Marinho: \"Estamos juntos\".",
@@ -2272,7 +2538,15 @@
    "flag": null,
    "pos": "non",
    "cand": false,
-   "ev": [],
+   "ev": [
+    {
+     "d": "30/10/2026",
+     "t": "A coluna de Beatriz Manfredini (Jovem Pan) afirma que ele integra a ala do PP que apoia Marinho; o texto não traz fala dele.",
+     "s": "jp_3010",
+     "added": "2026-11-22",
+     "nv": "relatada"
+    }
+   ],
    "contato": {
     "email": "sen.laerciooliveira@senado.leg.br",
     "u": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4811",
@@ -2362,6 +2636,20 @@
    "pos": "non",
    "cand": false,
    "ev": [
+    {
+     "d": "30/11/2026",
+     "t": "A Rádio Pampa (coluna Cláudio Humberto) afirma que aliados de Alcolumbre o contam entre os votos certos do PL para a reeleição dele; o texto não traz fala dele.",
+     "s": "rpampa_3011",
+     "added": "2026-12-01",
+     "nv": "relatada"
+    },
+    {
+     "d": "23/11/2026",
+     "t": "A Tribuna da Internet, reproduzindo reportagem de O Globo, afirma que no PL ele é citado entre os votos que o partido não espera para Marinho. O texto não traz fala dele.",
+     "s": "tribint_2311",
+     "nv": "relatada",
+     "added": "2026-11-24"
+    },
     {
      "d": "21/11/2026",
      "t": "A TV Sim Brasil afirma que Marinho não conta com o voto dele; o texto não traz fala dele.",
@@ -2475,8 +2763,8 @@
  },
  "META": {
   "schema": 1,
-  "lastScan": "2026-11-21T17:36:31-03:00",
-  "lastChange": "2026-11-21T17:36:31-03:00",
+  "lastScan": "2026-12-01T21:56:34-03:00",
+  "lastChange": "2026-11-26T21:55:17-03:00",
   "claims": [
    {
     "quem": "Alcolumbre",
@@ -2507,6 +2795,42 @@
    }
   ],
   "changelog": [
+   {
+    "ts": "2026-12-01T21:56:34-03:00",
+    "txt": "Sem mudança no placar. Guilherme Derrite (PP-SP) acusa Alcolumbre de oferecer gabinete e apartamento em troca do voto (Folha de Patrocínio, 29/11). Relatadas sem fala direta (Rádio Pampa, coluna Cláudio Humberto, 30/11): aliados de Alcolumbre contam Eduardo Gomes como voto certo; Wellington Fagundes e Reinaldo Azambuja respondem que votam em Marinho; Alcolumbre espera abstenção de Michelle Bolsonaro."
+   },
+   {
+    "ts": "2026-11-30T21:54:39-03:00",
+    "txt": "Sem mudança no placar. Nenhuma declaração nova de senador encontrada. Pendência da NSC Total fechada: a página, lida hoje, é de 09/11 e não nomeia dissidentes do PL nem traz fala direta."
+   },
+   {
+    "ts": "2026-11-29T21:55:54-03:00",
+    "txt": "Sem mudança no placar. Relatadas sem fala direta (Muita Informação, 09/11): Jaques Wagner e Rui Costa apoiariam Alcolumbre; Michelle Bolsonaro e Damares Alves apoiariam Tereza Cristina. Pendência da NSC Total segue aberta (busca alternativa sem resultado; prazo 30/11)."
+   },
+   {
+    "ts": "2026-11-28T21:58:00-03:00",
+    "txt": "Sem mudança no placar. Otto Alencar (PSD-BA) reafirma apoio a Alcolumbre (Muita Informação, entrevista à Rádio Metropole, 16/11). Pendência da NSC Total segue aberta (página ainda recusa leitura; prazo 30/11)."
+   },
+   {
+    "ts": "2026-11-26T21:55:17-03:00",
+    "txt": "Lahesio Bonfim (Novo-MA) → Marinho (entrevista à Revista Oeste, reproduzida pelo Blog do Gláucio Ericeira, 11/11). Relatada sem fala direta sobre o candidato: Jaime Bagattoli (Rondoniagora, 24/11). Pendência da Band (Michelle Bolsonaro e senador do PL) descartada: não verificável no prazo."
+   },
+   {
+    "ts": "2026-11-25T21:55:38-03:00",
+    "txt": "Sem mudança no placar. Bia Kicis (O Antagonista, 25/11) diz que a direita deve se unir para vencer Alcolumbre, sem dizer se vota em Marinho ou Tereza; posição mantida sem manifestação. Marcos Pontes reafirma apoio a Marinho (Correio da Manhã, 23/11). Relatada sem fala direta: Michelle Bolsonaro (DCM com base em O Globo, 18/11). Pendência de Márcio Bittar descartada (prazo vencido); a da Band segue aberta."
+   },
+   {
+    "ts": "2026-11-24T21:55:24-03:00",
+    "txt": "Sem mudança no placar. Domingos Sávio (PL-MG) reafirma voto em Marinho (TV Sim Brasil, 24/11). Relatadas sem fala direta: Michelle Bolsonaro e Eduardo Gomes (Tribuna da Internet reproduzindo O Globo, 23/11); Arthur Lira (Folha de Pernambuco, 03/11). Pendência da Tribuna da Internet resolvida; Band (Michelle e senador do PL) e Márcio Bittar seguem abertas."
+   },
+   {
+    "ts": "2026-11-23T21:55:48-03:00",
+    "txt": "Sem mudança no placar. Relatadas sem fala direta: Michelle Bolsonaro (Correio do Estado, 13/11, e Imirante, 09/11). Novas pendências: textos da Tribuna da Internet (23/11) e da Band sobre Michelle Bolsonaro, que não puderam ser lidos. Pendência de Márcio Bittar segue aberta."
+   },
+   {
+    "ts": "2026-11-22T21:54:41-03:00",
+    "txt": "Sem mudança no placar. Relatadas sem fala direta: Damares Alves, Michelle Bolsonaro, Bia Kicis e Caroline de Toni (ND+, 21/11); Laércio Oliveira, Dr. Hiran, André Fufuca e Arthur Lira (coluna da Jovem Pan, 30/10). Nova pendência: fala de Márcio Bittar em apoio a Marinho publicada só pelo Portal Direto do Planalto (04/11)."
+   },
    {
     "ts": "2026-11-21T17:36:31-03:00",
     "txt": "Mauro Mendes (União-MT) → indefinido (entrevista ao Olhar Direto, 21/11: decide no ano que vem). Tereza Cristina mantém candidatura e admite retirá-la mais adiante (Folha de S.Paulo, via Gazeta do Povo, 19/11). Relatadas sem fala direta: Michelle Bolsonaro e Eduardo Gomes (TV Sim Brasil). Varredura manual cobrindo 17 a 21/11; prévia e página de cópia antigas não existem mais, nova página de cópia criada."
@@ -2581,6 +2905,46 @@
    }
   ],
   "pending": [
+   {
+    "ts": "2026-11-27T21:55:23-03:00",
+    "nome": "Dissidentes do PL não identificados",
+    "txt": "Matéria da NSC Total sobre \"prévia\" entre Marinho e Tereza Cristina e assédio de Alcolumbre a dissidentes do PL; a página recusou leitura automática e a data não está no endereço (contexto indica nov/2026). Verificar se nomeia senadores e se há fala direta.",
+    "s": "nsc_2711",
+    "status": "descartada",
+    "prazo": "2026-11-30T21:55:23-03:00",
+    "resolucao": "Página lida em 30/11: matéria de 09/11/2026 não nomeia senadores dissidentes do PL nem traz fala direta sobre voto; nada a registrar.",
+    "fechadoEm": "2026-11-30T21:54:39-03:00"
+   },
+   {
+    "ts": "2026-11-23T21:55:48-03:00",
+    "nome": "Michelle Bolsonaro",
+    "txt": "Tribuna da Internet (23/11) publicou texto cujo título diz que ela se afasta de Marinho e pode apoiar Tereza Cristina; a página não pôde ser lida. Verificar o veículo original creditado e se há fala dela.",
+    "s": "tribint_2311",
+    "status": "resolvida",
+    "prazo": "2026-11-26T21:55:48-03:00",
+    "resolucao": "Texto lido (reproduz O Globo, 23/11): relato sem fala dela, registrado como ev relatada; Eduardo Gomes também citado como relatada.",
+    "fechadoEm": "2026-11-24T21:55:24-03:00"
+   },
+   {
+    "ts": "2026-11-23T21:55:48-03:00",
+    "nome": "Senador do PL não identificado (e Michelle Bolsonaro)",
+    "txt": "Band publicou matéria cujo título diz que Michelle Bolsonaro e um senador do PL não devem apoiar Marinho; a página não pôde ser lida e a data não aparece no endereço. Verificar data, quem é o senador e se há fala direta. Varredura de 24/11: endereço com data (…-202611120835, 12/11/2026) encontrado, mas a página segue sem leitura; o senador continua não identificado. Varredura de 25/11: página segue sem leitura; republicação no DCM (18/11) não é a mesma matéria e não identifica o senador. Varredura de 26/11: página segue sem leitura e nenhuma outra cobertura identifica o senador.",
+    "s": "band_mich",
+    "status": "descartada",
+    "prazo": "2026-11-26T21:55:48-03:00",
+    "resolucao": "não verificável no prazo",
+    "fechadoEm": "2026-11-26T21:55:17-03:00"
+   },
+   {
+    "ts": "2026-11-22T21:54:41-03:00",
+    "nome": "Márcio Bittar",
+    "txt": "Portal Direto do Planalto (04/11, sem redação identificada) traz fala de Bittar em reunião de apoio a Marinho: \"Rogério, você tem o meu apoio\". Procurar a fala em veículo com redação identificada ou em canal oficial do senador. Varredura de 23/11: nova busca não achou a fala em outro veículo; segue aberta até o prazo. Varredura de 24/11: nova busca não achou a fala em outro veículo. Varredura de 25/11: nova busca não achou a fala em outro veículo.",
+    "s": "dplan_0411",
+    "status": "descartada",
+    "prazo": "2026-11-25T21:54:41-03:00",
+    "resolucao": "não verificável no prazo",
+    "fechadoEm": "2026-11-25T21:55:38-03:00"
+   },
    {
     "ts": "2026-11-12T21:56:28-03:00",
     "nome": "Lucas Barreto (e outros do Amapá)",
@@ -2712,8 +3076,8 @@
    }
   ],
   "motor": {
-   "lastRun": "2026-11-21T17:36:31-03:00",
-   "githubStatus": "aguardando colagem manual: Mauro Mendes → indefinido; +1 declaração Tereza Cristina; +2 relatadas (Michelle Bolsonaro, Eduardo Gomes)",
+   "lastRun": "2026-12-01T21:56:34-03:00",
+   "githubStatus": "aguardando colagem manual: Lahesio Bonfim → Marinho; +29 evs desde 21/11 (23 relatadas)",
    "githubLastPush": null
   }
  }
