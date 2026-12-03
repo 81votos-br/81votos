@@ -2763,7 +2763,7 @@
  },
  "META": {
   "schema": 1,
-  "lastScan": "2026-12-01T21:56:34-03:00",
+  "lastScan": "2026-12-02T21:54:51-03:00",
   "lastChange": "2026-11-26T21:55:17-03:00",
   "claims": [
    {
@@ -3076,8 +3076,8 @@
    }
   ],
   "motor": {
-   "lastRun": "2026-12-01T21:56:34-03:00",
-   "githubStatus": "aguardando colagem manual: Lahesio Bonfim → Marinho; +29 evs desde 21/11 (23 relatadas)",
+   "lastRun": "2026-12-02T21:54:51-03:00",
+   "githubStatus": "site em dia",
    "githubLastPush": null
   }
  }
